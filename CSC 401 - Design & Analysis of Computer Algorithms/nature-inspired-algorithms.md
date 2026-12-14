@@ -1,9 +1,4 @@
-# 20 Nature-Inspired Algorithms (Not in the Paper)
-
-Companion to *Meta-Heuristics Algorithms based on the Grouping of Animals by Social Behavior for the Traveling Salesman Problem* (Ruiz-Vanoye et al., IJCOPI 2012). Grouped by the paper's four clusters. Steps are simplified to the core loop. Where the metaphor borders another cluster, it is noted.
-
----
-
+# 20 Nature-Inspired Algorithms
 ## Swarm algorithms (insects, zooplankton)
 
 ### 1. Glowworm Swarm Optimization (GSO)
@@ -198,11 +193,3 @@ Companion to *Meta-Heuristics Algorithms based on the Grouping of Animals by Soc
   4. Commanders form harems, with hinds assigned by strength.
   5. Mating produces offspring, and the best go to the next generation.
 - **Uses:** scheduling, supply chain, benchmark optimization.
-
----
-
-## Notes
-
-- **Cluster borders:** Krill Herd and Salp Swarm are marine, and the paper's schools/swarms split blurs for them. Cuckoo Search is flock-adjacent because of the brood-parasite behavior, not flight dynamics.
-- **TSP fit:** Most of these are continuous-space algorithms. For TSP you'd need a discrete encoding (permutations with swap/insertion operators), as the paper's PSO works do.
-- **Easiest to implement first:** GWO, WOA, and Cuckoo Search have simple update rules and plenty of reference code.
